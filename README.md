@@ -56,7 +56,7 @@ Crie os arquivos ```appsettings.json``` e ```appsettin.Development.json```:
 }
 ```
 
-### Frontend (.env)
+### Frontend
 
 No arquivo ```src/api/httpClient.ts```:
 
